@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download a Virus</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="glass-panel">
+            <h1 id="title">System Compromise Utility</h1>
+            <p id="subtitle">Select a payload to begin the infection process.</p>
+            
+            <div id="action-area">
+                <button id="virus-btn" class="cyber-btn"><span>Give me a random virus</span></button>
+            </div>
+            
+            <div id="progress-area" class="hidden">
+                <p id="status-text">Downloading...</p>
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                <p id="percentage">0%</p>
+            </div>
+            
+            <div id="completion-area" class="hidden">
+                <h2 class="glitch" data-text="Enjoy the last few minutes of your computer's useful life :)">Enjoy the last few minutes of your computer's useful life :)</h2>
+            </div>
+        </div>
+    </div>
+    <div class="scanlines"></div>
+    <script src="script.js"></script>
+</body>
+</html>
